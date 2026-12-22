@@ -213,4 +213,4 @@ Pull requests are welcome. A good prompt here:
 
 ---
 
-Maintained by the team behind [MadGPT](https://madgpt.io), an AI workspace with 7 models in one chat, an opt-in Uncensored model and a VS Code agent. More tips on [DEV](https://dev.to/madgpt).
+Maintained by the team behind [MadGPT](https://madgpt.io), an AI chat with 4 models plus Auto, an opt-in Uncensored model and a VS Code agent on the Lifetime plan. More tips on [DEV](https://dev.to/madgpt).
